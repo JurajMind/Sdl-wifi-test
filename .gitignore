@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Gradle / Android build output
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Local machine configuration
+local.properties
+
+# Android Studio user state
+.idea/
+
+# Keystores and signing
+*.jks
+*.keystore
+*.pem
